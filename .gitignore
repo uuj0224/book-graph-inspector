@@ -1,0 +1,18 @@
+# Python
+/.venv/
+/.venv-graph/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets, serialized graphs and accompanying spreadsheets
+/Children.csv
+/train.csv
+/test.csv
+/Children.pt
+/文本说明.xlsx
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
